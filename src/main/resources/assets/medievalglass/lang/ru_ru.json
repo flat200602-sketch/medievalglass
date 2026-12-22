@@ -1,0 +1,11 @@
+{
+  "block.medievalglass.diamond_leaded_glass": "Ромбовидное свинцовое стекло",
+  "block.medievalglass.diamond_leaded_glass_pane": "Ромбовидное свинцовое стекло (панель)",
+  "block.medievalglass.square_leaded_glass": "Клетчатое свинцовое стекло",
+  "block.medievalglass.square_leaded_glass_pane": "Клетчатое свинцовое стекло (панель)",
+  "block.medievalglass.arched_glass": "Арочное стекло",
+  "block.medievalglass.arched_glass_pane": "Арочное стекло (панель)",
+  "block.medievalglass.stained_medieval_glass": "Средневековый витраж",
+  "block.medievalglass.stained_medieval_glass_pane": "Средневековый витраж (панель)",
+  "itemGroup.medievalglass": "Средневековые стёкла"
+}

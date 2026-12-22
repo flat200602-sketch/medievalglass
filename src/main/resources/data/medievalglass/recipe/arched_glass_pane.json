@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "medievalglass:arched_glass"
+    }
+  },
+  "result": {
+    "id": "medievalglass:arched_glass_pane",
+    "count": 16
+  }
+}
